@@ -1,0 +1,14 @@
+[package]
+name = "janksandbox"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Internal
+jankhash.workspace = true
+
+# External
+dashmap.workspace = true
+paste.workspace = true
+parking_lot.workspace = true
+thiserror.workspace = true
